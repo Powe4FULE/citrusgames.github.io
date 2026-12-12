@@ -4,175 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Citrus Games</title>
-<meta name="claude:search" content="Website for Citrus Games, an independent video game studio that sells its games on Steam. Visitors browse a featured game, a grid of other games with Steam links, studio news and a sign-up form. Bright citrus look: a glossy orange bubble-letter logo and an orange-slice sun over layered green hills with fruit trees whose oranges fall, fade and grow back, beside a small adventurer with a waving flag; as you scroll, the hills bunch together and the sun sinks in a parallax effect. It opens in dark mode, with a switch beside the Steam button for light mode. Orange, lemon and lime colours. A game studio homepage, indie developer site or landing page.">
-<meta name="description" content="Citrus Games is an independent studio making bright, handcrafted games for PC. Find all our games on Steam.">
+<meta name="claude:search" content="Website for Citrus Games, a two-person indie game studio that sells its games on Steam. The home page opens on a parallax illustration of an orange-slice sun over citrus hills, where oranges fall from the trees and a small adventurer waves a flag, followed by a newest-release spot and an about-the-studio section; separate pages hold the games, news and contact details. Dark mode first, with a light-mode switch beside the Steam button, in orange, lemon and lime colours. A game studio homepage or indie developer site.">
+<meta name="description" content="Citrus Games is a two-person indie studio making platformers and survival games, sold on Steam.">
 <!-- Social share preview: add og:image once you have a banner image -->
 <meta property="og:title" content="Citrus Games">
-<meta property="og:description" content="Bright, handcrafted indie games for PC, on Steam.">
+<meta property="og:description" content="Indie platformers and survival games, on Steam.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Ccircle cx='20' cy='20' r='19' fill='%23e8590c'/%3E%3Ccircle cx='20' cy='20' r='16' fill='%23fff4e0'/%3E%3Ccircle cx='20' cy='20' r='14' fill='%23ff922b'/%3E%3Cg stroke='%23fff4e0' stroke-width='2.2'%3E%3Cpath d='M6 20h28M20 6v28M10 10l20 20M30 10L10 30'/%3E%3C/g%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
 <script>try{if(localStorage.getItem('citrus-mode')==='light')document.documentElement.dataset.mode='light'}catch(e){}</script>
-<style>
-:root{
-  color-scheme:dark;
-  --bg:light-dark(#ffffff,#1c0f07);
-  --ink:light-dark(#2a1405,#fff1e0);
-  --muted:light-dark(#6b4a33,#d9bfa6);
-  --card:light-dark(#fff6ea,#2a170b);
-  --line:light-dark(#f3dcc2,#4a2c17);
-  --sun:light-dark(#ff6b1a,#b8430c);
-  --zest:light-dark(#ffd43b,#3a2a06);
-  --lime:light-dark(#2b8a3e,#a9e34b);
-  --btn:light-dark(#2a1405,#ffd43b);
-  --btnink:light-dark(#ffffff,#2a1405);
-  --sky1:light-dark(#fff1c2,#1e0e10);
-  --sky2:light-dark(#ffbf66,#8a3209);
-  --glow:light-dark(#fff8db,#ffb35c);
-  --cloud:light-dark(#fffaf0,#5a2a18);
-  --cloudS:light-dark(#ffe0b3,#3e1a0f);
-  --m0:light-dark(#ffd9a0,#4a1d10);
-  --m0b:light-dark(#ffc98a,#3a160c);
-  --h1:light-dark(#ffb36b,#5c240b);
-  --h1b:light-dark(#ff9f50,#4a1d09);
-  --h1l:light-dark(#ffd6a3,#8a3a14);
-  --ft:light-dark(#c9a24e,#3f2a0c);
-  --h2:light-dark(#b5e655,#2f5a0f);
-  --h2b:light-dark(#94d82d,#26490c);
-  --h2l:light-dark(#e1f7a8,#4f8a1b);
-  --h3:light-dark(#82c91e,#1f3d08);
-  --h3b:light-dark(#5c940d,#173006);
-  --h3l:light-dark(#c0eb75,#3a6b14);
-  --tr:light-dark(#5c940d,#1c3a07);
-  --trs:light-dark(#3d6e08,#0f2304);
-  --trl:light-dark(#82c91e,#2e5a10);
-  --trunk:light-dark(#7a4a1d,#3b220c);
-  --fig:light-dark(#2a1405,#0d0603);
-  --foot:light-dark(#2a1405,#120904);
-}
-/* dark by default; the switch in the nav sets data-mode="light" */
-:root[data-mode=light]{color-scheme:light}
-*{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:24px}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Nunito,system-ui,sans-serif;overflow-x:clip}
-img,svg{max-width:100%}
-h1,h2,h3{font-family:Fredoka,Nunito,sans-serif;font-weight:600;line-height:1.05;margin:0 0 .4em}
-h1{font-size:clamp(40px,5.4vw,58px)}
-h2{font-size:clamp(32px,4vw,46px)}
-h3{font-size:24px}
-p{margin:0 0 1em;max-width:62ch}
-a{color:inherit}
-a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--lime);outline-offset:3px}
-.band{padding-block:clamp(40px,6vw,88px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
-.wrap{max-width:1240px;margin:0 auto}
-.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px}
-.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;background:var(--btn);color:var(--btnink);font-weight:800;text-decoration:none;border:2px solid var(--btn);font-family:inherit;font-size:16px;cursor:pointer}
-.btn.ghost{background:transparent;color:var(--ink);border-color:currentColor}
-.btn:hover{filter:brightness(1.12)}
-.note{font-size:14px;color:var(--muted);margin-top:20px}
-
-/* nav + hero */
-.hero{position:relative;overflow:hidden;background:linear-gradient(var(--sky1),var(--sky2));min-height:clamp(600px,88vh,820px);display:flex;flex-direction:column}
-.art{position:absolute;inset:0;width:100%;height:100%;display:block}
-.nav,.lead{position:relative;z-index:1}
-.nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px;padding-block:18px}
-.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
-.brand svg{width:44px;height:44px;flex:none}
-.brand img{height:34px;width:auto;display:block}
-@media (max-width:420px){.brand img{height:26px}.brand svg{width:36px;height:36px}}
-.links{display:flex;flex-wrap:wrap;align-items:center;gap:4px 22px;font-weight:800}
-.links a{text-decoration:none;padding:10px 0}
-.links a:hover{text-decoration:underline;text-underline-offset:4px}
-.links .btn{padding:0 18px;min-height:44px}
-.mode{display:inline-flex;align-items:center;justify-content:center;width:64px;height:44px;padding:0;border:0;background:none;color:var(--ink);cursor:pointer}
-.track{position:relative;display:block;width:60px;height:32px;border-radius:999px;border:2px solid currentColor;background:light-dark(#ffe8a3,#2a170b)}
-.knob{position:absolute;top:2px;left:2px;width:24px;height:24px;border-radius:50%;background:light-dark(#ff7a1a,#ffd43b);display:grid;place-items:center;transition:transform .25s}
-.knob svg{width:16px;height:16px}
-:root[data-mode=light] .knob{transform:translateX(28px)}
-.sun,:root[data-mode=light] .moon{display:none}
-:root[data-mode=light] .sun{display:block}
-.lead{padding-top:clamp(24px,5vw,72px);padding-bottom:24px}
-.copy{max-width:min(560px,46%)}
-.copy p{font-size:clamp(17px,1.6vw,20px)}
-.spin{transform-box:fill-box;transform-origin:center;animation:spin 120s linear infinite}
-@keyframes spin{to{transform:rotate(360deg)}}
-.fruit{transform-box:fill-box;transform-origin:center;animation:drop 8s infinite both}
-@keyframes drop{
-  0%{transform:translateY(0) scale(0);opacity:0}
-  8%{transform:translateY(0) scale(1);opacity:1}
-  50%{transform:translateY(0) scale(1);opacity:1;animation-timing-function:cubic-bezier(.55,0,1,.45)}
-  60%{transform:translateY(var(--fall)) scale(1);animation-timing-function:ease-out}
-  64%{transform:translateY(calc(var(--fall) - 5px)) scale(1);animation-timing-function:ease-in}
-  68%{transform:translateY(var(--fall)) scale(1);opacity:1}
-  88%{transform:translateY(var(--fall)) scale(1);opacity:0}
-  100%{transform:translateY(var(--fall)) scale(0);opacity:0}
-}
-@media (prefers-reduced-motion:reduce){.spin,.fruit{animation:none}.knob{transition:none}html{scroll-behavior:auto}}
-@media (max-width:760px){
-  .hero{min-height:0}
-  .art{position:static;height:300px;order:3}
-  .copy{max-width:none}
-  .lead{padding-bottom:0}
-}
-
-/* games */
-.feat{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
-.cap{border-radius:18px;overflow:hidden;display:block;line-height:0;box-shadow:0 18px 40px -22px rgba(80,30,0,.55)}
-.cap svg{width:100%;height:auto;display:block}
-.pill{display:inline-block;font-size:14px;font-weight:800;padding:4px 12px;border-radius:999px;background:var(--zest);color:light-dark(#2a1405,#ffe066);margin-bottom:12px}
-.pill.out{background:light-dark(#d3f9d8,#1f3d08);color:light-dark(#1b5e20,#c0eb75)}
-.pill.dev{background:light-dark(#ffe3d1,#4a1f08);color:light-dark(#a33a00,#ffc078)}
-.tags{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0 0 16px}
-.tags li{font-size:14px;padding:4px 12px;border-radius:8px;border:1.5px solid var(--line);color:var(--muted)}
-.more{margin-top:clamp(48px,6vw,80px)}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:24px;margin-top:20px}
-.card{background:var(--card);border-radius:20px;overflow:hidden;display:flex;flex-direction:column}
-.card .cap{border-radius:0;box-shadow:none}
-.card .body{padding:20px 22px 24px;display:flex;flex-direction:column;flex:1}
-.card p{color:var(--muted);flex:1}
-.card a.go{font-weight:800;text-decoration:none;color:var(--lime);min-height:44px;display:inline-flex;align-items:center}
-.card a.go:hover{text-decoration:underline}
-
-/* about */
-.about{background:var(--sun);color:light-dark(#2a1405,#fff1e0)}
-.about .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:start}
-.facts{display:grid;gap:14px}
-.fact{display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px;align-items:center;background:light-dark(rgba(255,255,255,.28),rgba(0,0,0,.22));border-radius:16px;padding:16px 20px}
-.fact b{font:700 clamp(36px,4vw,48px)/1 Fredoka,sans-serif;min-width:1.7em}
-.fact span{font-weight:600}
-
-/* news */
-.posts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:24px;margin-top:24px}
-.post{border-top:4px solid var(--sun);padding-top:16px}
-.post time{font-size:14px;color:var(--muted);font-weight:700}
-.post h3{margin:6px 0 10px;font-size:22px}
-.post p{color:var(--muted)}
-
-/* join */
-.join{background:var(--zest)}
-.join .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:start}
-form{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px}
-label.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
-input[type=email]{flex:1 1 240px;min-height:52px;padding:0 18px;border-radius:999px;border:2px solid var(--ink);background:var(--bg);color:var(--ink);font:16px Nunito,sans-serif}
-#joinmsg{min-height:1.6em;font-weight:700;margin-top:12px}
-.contact{display:grid;gap:14px}
-.contact div{background:light-dark(rgba(255,255,255,.55),rgba(0,0,0,.25));border-radius:16px;padding:16px 20px}
-.contact small{display:block;font-size:14px;color:var(--muted);font-weight:700}
-.contact strong{overflow-wrap:anywhere}
-
-/* footer */
-footer{background:var(--foot);color:#fff1e0}
-footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px;align-items:center}
-footer nav{display:flex;flex-wrap:wrap;gap:4px 22px}
-footer nav a{text-decoration:none;padding:10px 0;font-weight:700}
-footer nav a:hover{text-decoration:underline}
-footer p{margin:0;font-size:14px;opacity:.8}
-
-@media (max-width:860px){
-  .feat,.about .wrap,.join .wrap{grid-template-columns:minmax(0,1fr)}
-}
-</style>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 
@@ -310,15 +152,14 @@ footer p{margin:0;font-size:14px;opacity:.8}
   </svg>
 
   <header class="nav band">
-    <a class="brand" href="#top" aria-label="Citrus Games home">
+    <a class="brand" href="index.html" aria-label="Citrus Games home">
       <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#e8590c"/><circle cx="20" cy="20" r="16" fill="#fff4e0"/><circle cx="20" cy="20" r="14" fill="#ff922b"/><g stroke="#fff4e0" stroke-width="2.2" stroke-linecap="round"><line x1="7" y1="20" x2="33" y2="20"/><line x1="20" y1="7" x2="20" y2="33"/><line x1="10.8" y1="10.8" x2="29.2" y2="29.2"/><line x1="29.2" y1="10.8" x2="10.8" y2="29.2"/></g></svg>
       <img src="logo.png" alt="" width="546" height="65">
     </a>
     <nav class="links" aria-label="Main">
-      <a href="#games">Games</a>
-      <a href="#about">About</a>
-      <a href="#news">News</a>
-      <a href="#contact">Contact</a>
+      <a href="games.html">Games</a>
+      <a href="news.html">News</a>
+      <a href="contact.html">Contact</a>
       <!-- Replace with your Steam developer page URL -->
       <a class="btn" href="https://store.steampowered.com/">Steam</a>
       <button class="mode" id="mode" type="button" role="switch" aria-checked="false" aria-label="Light mode" title="Light mode">
@@ -336,8 +177,8 @@ footer p{margin:0;font-size:14px;opacity:.8}
         <h1>Citrus Games</h1>
         <p>An independent studio making bright, handcrafted games for PC. Every game we make is available on Steam.</p>
         <div class="btns">
-          <a class="btn" href="#games">See our games</a>
-          <a class="btn ghost" href="#contact">Get updates</a>
+          <a class="btn" href="games.html">See our games</a>
+          <a class="btn ghost" href="contact.html">Get updates</a>
         </div>
       </div>
     </div>
@@ -345,125 +186,11 @@ footer p{margin:0;font-size:14px;opacity:.8}
 </section>
 
 <main>
-  <section class="band" id="games">
+  <section class="band" id="newest">
     <div class="wrap">
-      <div class="feat">
-        <a class="cap" href="https://store.steampowered.com/" aria-label="Zest Quest on Steam">
-          <svg viewBox="0 0 616 353" role="img" aria-label="Zest Quest cover art: a hero on a cliff facing a giant floating lemon">
-            <defs><linearGradient id="zq" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b7285"/><stop offset="1" stop-color="#66d9e8"/></linearGradient></defs>
-            <rect width="616" height="353" fill="url(#zq)"/>
-            <path d="M0 250 L90 172 L160 226 L250 142 L340 222 L420 162 L520 232 L616 182 V353 H0Z" fill="#99e9f2" opacity=".75"/>
-            <path d="M0 292 L120 222 L210 272 L300 212 L400 282 L500 232 L616 272 V353 H0Z" fill="#1098ad"/>
-            <g>
-              <path d="M350 130 C365 72 495 72 510 130 C495 188 365 188 350 130Z" fill="#ffd43b"/>
-              <path d="M350 130 C365 188 495 188 510 130 C478 162 382 162 350 130Z" fill="#fab005"/>
-              <ellipse cx="405" cy="104" rx="30" ry="9" fill="#fff9db" opacity=".75" transform="rotate(-12 405 104)"/>
-              <path d="M500 112 c20 -30 50 -28 62 -20 c-14 22 -40 30 -62 20z" fill="#40c057"/>
-            </g>
-            <g fill="#fff9db" opacity=".9"><circle cx="300" cy="80" r="3"/><circle cx="560" cy="60" r="2.5"/><circle cx="540" cy="190" r="3"/><circle cx="330" cy="190" r="2"/></g>
-            <path d="M0 300 C60 270 140 268 200 290 L232 353 H0Z" fill="#0b3d46"/>
-            <g fill="#0b3d46" transform="translate(110 280)">
-              <circle cy="-46" r="10"/>
-              <path d="M-10 -36 h20 l4 30 h-28z"/>
-              <rect x="-9" y="-10" width="7" height="14" rx="3"/>
-              <rect x="2" y="-10" width="7" height="14" rx="3"/>
-              <path d="M12 -28 l30 -30 l5 5 l-30 30z"/>
-            </g>
-            <text x="34" y="82" font-family="Fredoka, sans-serif" font-weight="700" font-size="60" fill="#fff" stroke="#0b3d46" stroke-width="7" paint-order="stroke" stroke-linejoin="round">Zest Quest</text>
-          </svg>
-        </a>
-        <div>
-          <span class="pill">Coming 2027 · Wishlist now</span>
-          <h2>Zest Quest</h2>
-          <p>A hand-drawn action adventure across floating citrus islands. Explore a sunlit world, outsmart grumpy guardians and find out why there's a giant lemon in the sky.</p>
-          <ul class="tags"><li>Action</li><li>Adventure</li><li>Singleplayer</li><li>Controller support</li></ul>
-          <div class="btns">
-            <!-- Replace with the game's Steam store URL -->
-            <a class="btn" href="https://store.steampowered.com/">Wishlist on Steam</a>
-            <a class="btn ghost" href="#news">Read the devlog</a>
-          </div>
-        </div>
-      </div>
-
-      <div class="more">
-        <h2>All games</h2>
-        <div class="grid">
-          <article class="card">
-            <a class="cap" href="https://store.steampowered.com/" aria-label="Rind Runner on Steam">
-              <svg viewBox="0 0 460 215" role="img" aria-label="Rind Runner cover art: a lime character sprinting">
-                <rect width="460" height="215" fill="#ff922b"/>
-                <g stroke="#ffd8a8" stroke-width="7" stroke-linecap="round"><line x1="40" y1="118" x2="160" y2="118"/><line x1="80" y1="144" x2="182" y2="144"/><line x1="30" y1="170" x2="150" y2="170"/></g>
-                <rect y="192" width="460" height="23" fill="#d9480f"/>
-                <g stroke="#2a1405" stroke-width="7" stroke-linecap="round" fill="none"><path d="M262 160 l-24 32"/><path d="M290 162 l26 26"/></g>
-                <circle cx="282" cy="128" r="46" fill="#94d82d" stroke="#2a1405" stroke-width="6"/>
-                <g stroke="#d8f5a2" stroke-width="4" stroke-linecap="round"><line x1="282" y1="96" x2="282" y2="160"/><line x1="254" y1="112" x2="310" y2="144"/></g>
-                <circle cx="298" cy="116" r="7" fill="#2a1405"/><circle cx="316" cy="118" r="6" fill="#2a1405"/>
-                <path d="M300 82 c10 -22 32 -24 42 -16 c-10 16 -28 22 -42 16z" fill="#2b8a3e"/>
-                <text x="24" y="62" font-family="Fredoka, sans-serif" font-weight="700" font-size="46" fill="#2a1405">Rind Runner</text>
-              </svg>
-            </a>
-            <div class="body">
-              <span class="pill out">Out now</span>
-              <h3>Rind Runner</h3>
-              <p>A fast, one-button endless runner. Dodge, dash and juggle combos through ever-changing orchards.</p>
-              <a class="go" href="https://store.steampowered.com/">View on Steam →</a>
-            </div>
-          </article>
-
-          <article class="card">
-            <a class="cap" href="https://store.steampowered.com/" aria-label="Pulp Panic on Steam">
-              <svg viewBox="0 0 460 215" role="img" aria-label="Pulp Panic cover art: a grid of colourful fruit tiles">
-                <rect width="460" height="215" fill="#c92a2a"/>
-                <g fill="#e03131">
-                  <rect x="250" y="34" width="44" height="44" rx="11"/><rect x="300" y="34" width="44" height="44" rx="11"/><rect x="350" y="34" width="44" height="44" rx="11"/><rect x="400" y="34" width="44" height="44" rx="11"/>
-                  <rect x="250" y="84" width="44" height="44" rx="11"/><rect x="300" y="84" width="44" height="44" rx="11"/><rect x="350" y="84" width="44" height="44" rx="11"/><rect x="400" y="84" width="44" height="44" rx="11"/>
-                  <rect x="250" y="134" width="44" height="44" rx="11"/><rect x="300" y="134" width="44" height="44" rx="11"/><rect x="350" y="134" width="44" height="44" rx="11"/><rect x="400" y="134" width="44" height="44" rx="11"/>
-                </g>
-                <g>
-                  <circle cx="272" cy="56" r="14" fill="#ff922b"/><circle cx="322" cy="56" r="14" fill="#ffd43b"/><circle cx="372" cy="56" r="14" fill="#94d82d"/><circle cx="422" cy="56" r="14" fill="#ffd43b"/>
-                  <circle cx="272" cy="106" r="14" fill="#94d82d"/><circle cx="322" cy="106" r="14" fill="#ff922b"/><circle cx="372" cy="106" r="14" fill="#ff922b"/><circle cx="422" cy="106" r="14" fill="#ff922b"/>
-                  <circle cx="272" cy="156" r="14" fill="#ffd43b"/><circle cx="322" cy="156" r="14" fill="#94d82d"/><circle cx="372" cy="156" r="14" fill="#ffd43b"/><circle cx="422" cy="156" r="14" fill="#94d82d"/>
-                </g>
-                <rect x="296" y="80" width="152" height="52" rx="14" fill="none" stroke="#fff" stroke-width="4"/>
-                <text x="24" y="74" font-family="Fredoka, sans-serif" font-weight="700" font-size="44" fill="#fff">Pulp</text>
-                <text x="24" y="124" font-family="Fredoka, sans-serif" font-weight="700" font-size="44" fill="#ffd43b">Panic</text>
-              </svg>
-            </a>
-            <div class="body">
-              <span class="pill out">Out now</span>
-              <h3>Pulp Panic</h3>
-              <p>A frantic match-three puzzler for one or two players. Chain fruit combos before the juicer fills up.</p>
-              <a class="go" href="https://store.steampowered.com/">View on Steam →</a>
-            </div>
-          </article>
-
-          <article class="card">
-            <a class="cap" href="https://store.steampowered.com/" aria-label="Grove Keeper on Steam">
-              <svg viewBox="0 0 460 215" role="img" aria-label="Grove Keeper cover art: a cottage beside an orange tree on green hills">
-                <rect width="460" height="215" fill="#ffd8a8"/>
-                <circle cx="96" cy="150" r="34" fill="#fff4e6"/>
-                <path d="M0 150 C120 120 240 130 460 140 V215 H0Z" fill="#a9e34b"/>
-                <path d="M0 186 C150 166 300 170 460 180 V215 H0Z" fill="#74b816"/>
-                <rect x="232" y="128" width="42" height="30" fill="#fff4e6"/>
-                <path d="M224 132 l29 -24 l29 24z" fill="#e8590c"/>
-                <rect x="247" y="140" width="11" height="18" fill="#7a4a1d"/>
-                <rect x="352" y="116" width="12" height="50" rx="4" fill="#7a4a1d"/>
-                <circle cx="358" cy="96" r="42" fill="#4f8a0b"/>
-                <path d="M358 54 a42 42 0 0 0 0 84 a52 52 0 0 1 0 -84z" fill="#3d6e08"/>
-                <g fill="#ff7a1a"><circle cx="340" cy="86" r="7"/><circle cx="372" cy="108" r="7"/><circle cx="378" cy="78" r="7"/><circle cx="350" cy="116" r="7"/></g>
-                <text x="24" y="62" font-family="Fredoka, sans-serif" font-weight="700" font-size="44" fill="#2a1405">Grove Keeper</text>
-              </svg>
-            </a>
-            <div class="body">
-              <span class="pill dev">In development</span>
-              <h3>Grove Keeper</h3>
-              <p>A cozy orchard sim. Grow rare citrus, trade with travelling merchants and restore a sleepy valley, season by season.</p>
-              <a class="go" href="https://store.steampowered.com/">Follow on Steam →</a>
-            </div>
-          </article>
-        </div>
-        <p class="note">Sample games, art, news and studio facts — swap in your own titles, Steam links and capsule images.</p>
-      </div>
+      <h2>Newest release</h2>
+      <!-- Put your newest game here once it's out -->
+      <div class="soon">Coming soon</div>
     </div>
   </section>
 
@@ -471,58 +198,15 @@ footer p{margin:0;font-size:14px;opacity:.8}
     <div class="wrap">
       <div>
         <h2>About the studio</h2>
-        <p>Citrus Games is a small independent studio. We make colourful, easy-to-pick-up games with real depth underneath, and we build every one of them with our players through open playtests on Discord.</p>
+        <p>Citrus Games is a duo run studio. We specialize in indie games, platformers, and survival games. Built in Unity and VS Code, soundtracks made in FL Studio and BandLab.</p>
         <p>We sell our games on Steam, so you can buy, wishlist and follow us there to hear the moment something new comes out.</p>
-        <div class="btns"><a class="btn" href="#contact">Work with us</a></div>
+        <div class="btns"><a class="btn" href="contact.html">Work with us</a></div>
       </div>
       <div class="facts">
-        <div class="fact"><b>4</b><span>games made, from arcade to cozy</span></div>
-        <div class="fact"><b>1</b><span>game in development right now</span></div>
-        <div class="fact"><b>PC</b><span>every game available on Steam</span></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="band" id="news">
-    <div class="wrap">
-      <h2>News and devlogs</h2>
-      <div class="posts">
-        <article class="post">
-          <time datetime="2026-11-28">28 November 2026</time>
-          <h3>Zest Quest devlog: building the sky islands</h3>
-          <p>How we hand-paint each island, and why the giant lemon took three tries to get right.</p>
-        </article>
-        <article class="post">
-          <time datetime="2026-10-14">14 October 2026</time>
-          <h3>Pulp Panic update adds online co-op</h3>
-          <p>Team up with a friend online, plus new boards, a colour-blind mode and dozens of fixes.</p>
-        </article>
-        <article class="post">
-          <time datetime="2026-09-02">2 September 2026</time>
-          <h3>Announcing Grove Keeper</h3>
-          <p>Our first cozy game is on the way. Here's the first look at the valley you'll bring back to life.</p>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <section class="band join" id="contact">
-    <div class="wrap">
-      <div>
-        <h2>Get news about our games</h2>
-        <p>One short email when we launch a game, open a playtest or ship a big update. No spam.</p>
-        <!-- To collect real sign-ups, connect a free form service (e.g. Formspree, Buttondown) here -->
-        <form id="join">
-          <label class="sr" for="email">Email address</label>
-          <input id="email" name="email" type="email" placeholder="you@example.com" required autocomplete="email">
-          <button class="btn" type="submit">Sign up</button>
-        </form>
-        <p id="joinmsg" role="status"></p>
-      </div>
-      <div class="contact">
-        <div><small>Business and press</small><strong>hello@citrusgames.example</strong></div>
-        <div><small>Community</small><a href="https://discord.com/">Join our Discord</a></div>
-        <div><small>Press kit</small><a href="#contact">Logos, screenshots and fact sheet</a></div>
+        <div class="fact"><b>0</b><span>games made so far</span></div>
+        <div class="fact"><b>2</b><span>games in development right now</span></div>
+        <!-- Placeholder until the sales count comes from Steamworks -->
+        <div class="fact"><b>###</b><span>copies of games sold</span></div>
       </div>
     </div>
   </section>
@@ -530,7 +214,7 @@ footer p{margin:0;font-size:14px;opacity:.8}
 
 <footer class="band">
   <div class="wrap">
-    <a class="brand" href="#top" aria-label="Back to top">
+    <a class="brand" href="index.html" aria-label="Citrus Games home">
       <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#e8590c"/><circle cx="20" cy="20" r="16" fill="#fff4e0"/><circle cx="20" cy="20" r="14" fill="#ff922b"/><g stroke="#fff4e0" stroke-width="2.2" stroke-linecap="round"><line x1="7" y1="20" x2="33" y2="20"/><line x1="20" y1="7" x2="20" y2="33"/><line x1="10.8" y1="10.8" x2="29.2" y2="29.2"/><line x1="29.2" y1="10.8" x2="10.8" y2="29.2"/></g></svg>
       <img src="logo.png" alt="" width="546" height="65">
     </a>
@@ -544,46 +228,6 @@ footer p{margin:0;font-size:14px;opacity:.8}
   </div>
 </footer>
 
-<script>
-{
-  // Light/dark switch: dark by default, choice remembered on this device
-  const root = document.documentElement;
-  const mode = document.getElementById('mode');
-  const isLight = () => root.dataset.mode === 'light';
-  mode.setAttribute('aria-checked', String(isLight()));
-  mode.addEventListener('click', () => {
-    const light = !isLight();
-    if (light) root.dataset.mode = 'light'; else delete root.dataset.mode;
-    mode.setAttribute('aria-checked', String(light));
-    try { localStorage.setItem('citrus-mode', light ? 'light' : 'dark'); } catch (e) {}
-  });
-
-  const form = document.getElementById('join');
-  const msg = document.getElementById('joinmsg');
-  form.addEventListener('submit', e => {
-    e.preventDefault();
-    msg.textContent = "Thanks! This sign-up form isn't connected yet, so nothing was sent. Hook it up to a free email service before launch.";
-  });
-
-  // Parallax: as you scroll, far layers slide down faster than near ones,
-  // so the hills bunch together and the citrus sun sinks behind them.
-  const art = document.querySelector('.art');
-  const still = matchMedia('(prefers-reduced-motion: reduce)');
-  const layers = [['sun', 240], ['cloud', 190], ['mtn', 150], ['far', 115], ['mid', 70], ['near', 25]]
-    .map(([id, k]) => [document.getElementById('L-' + id), k]);
-  let queued = false;
-  const move = () => {
-    queued = false;
-    const r = art.getBoundingClientRect();
-    const p = still.matches ? 0 : Math.min(1, Math.max(0, scrollY / (r.bottom + scrollY)));
-    for (const [el, k] of layers) el.style.transform = 'translateY(' + (p * k).toFixed(1) + 'px)';
-  };
-  addEventListener('scroll', () => { if (!queued) { queued = true; requestAnimationFrame(move); } }, { passive: true });
-  addEventListener('resize', move);
-  move();
-  // the waving flag is an SVG animation; hold it still for people who turn motion off
-  if (still.matches) art.pauseAnimations();
-}
-</script>
+<script src="site.js"></script>
 </body>
 </html>
