@@ -22,10 +22,12 @@
     </a>
     <nav class="links" aria-label="Main">
       <a href="games.html">Games</a>
+      <a href="admin.html" id="admin-link" hidden>Admin</a>
       <a href="news.html" aria-current="page">News</a>
       <a href="contact.html">Contact</a>
       <!-- Replace with your Steam developer page URL -->
       <a class="btn" href="https://store.steampowered.com/">Steam</a>
+      <button class="btn ghost" id="signin" type="button">Sign in</button>
       <button class="mode" id="mode" type="button" role="switch" aria-checked="false" aria-label="Light mode" title="Light mode">
         <span class="track"><span class="knob">
           <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="#2a1405"/></svg>
@@ -46,24 +48,8 @@
 <main>
   <section class="band" id="news">
     <div class="wrap">
-      <div class="posts">
-        <article class="post">
-          <time datetime="2026-11-28">28 November 2026</time>
-          <h3>Zest Quest devlog: building the sky islands</h3>
-          <p>How we hand-paint each island, and why the giant lemon took three tries to get right.</p>
-        </article>
-        <article class="post">
-          <time datetime="2026-10-14">14 October 2026</time>
-          <h3>Pulp Panic update adds online co-op</h3>
-          <p>Team up with a friend online, plus new boards, a colour-blind mode and dozens of fixes.</p>
-        </article>
-        <article class="post">
-          <time datetime="2026-09-02">2 September 2026</time>
-          <h3>Announcing Grove Keeper</h3>
-          <p>Our first cozy game is on the way. Here's the first look at the valley you'll bring back to life.</p>
-        </article>
-      </div>
-      <p class="note">Sample posts — replace them with your own news.</p>
+      <!-- Add news posts here -->
+      <div class="soon">No news yet</div>
     </div>
   </section>
 </main>
@@ -85,5 +71,6 @@
 </footer>
 
 <script src="site.js"></script>
+<script type="module" src="auth.js"></script>
 </body>
 </html>
