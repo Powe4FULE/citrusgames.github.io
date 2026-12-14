@@ -173,19 +173,14 @@ footer p{margin:0;font-size:14px;opacity:.8}
 
 [hidden]{display:none!important}
 
-/* sign-in dialog */
-.dlg{border:0;border-radius:20px;padding:28px;width:min(460px,calc(100vw - 32px));background:var(--card);color:var(--ink)}
-.dlg::backdrop{background:rgba(0,0,0,.55)}
-.dlg h2{font-size:32px;margin-right:40px}
-.dlg .x{position:absolute;top:10px;right:10px;width:44px;height:44px;border:0;border-radius:50%;background:none;color:inherit;font-size:28px;line-height:1;cursor:pointer}
-.dlg .or{margin:20px 0 4px;color:var(--muted);font-weight:700}
-.dlg .btn:disabled,.dlg input:disabled{opacity:.45;cursor:not-allowed;filter:none}
-#signin-msg{min-height:1.6em;font-weight:700;margin:14px 0 0}
+#admin-status{min-height:1.6em;font-weight:700;margin-top:14px}
+.btn:disabled{opacity:.45;cursor:not-allowed;filter:none}
 
 /* admin page: the tools show only while the admin is signed in */
 .admin-only{display:none}
 :root[data-admin] .admin-only{display:block}
 :root[data-admin] .locked{display:none}
+.admin-only .btns{margin-top:24px}
 .tools{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:20px;margin-top:20px}
 .tool{display:flex;flex-direction:column;gap:6px;background:var(--card);border:2px solid transparent;border-radius:20px;padding:20px 22px;text-decoration:none}
 .tool:hover{border-color:var(--sun)}

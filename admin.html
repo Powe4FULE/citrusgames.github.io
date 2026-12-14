@@ -28,7 +28,6 @@
       <a href="contact.html">Contact</a>
       <!-- Replace with your Steam developer page URL -->
       <a class="btn" href="https://store.steampowered.com/">Steam</a>
-      <button class="btn ghost" id="signin" type="button">Sign in</button>
       <button class="mode" id="mode" type="button" role="switch" aria-checked="false" aria-label="Light mode" title="Light mode">
         <span class="track"><span class="knob">
           <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="#2a1405"/></svg>
@@ -49,7 +48,11 @@
 <main>
   <section class="band">
     <div class="wrap">
-      <p class="locked">This page is for the studio's admin. Use Sign in at the top with the admin account to open it.</p>
+      <div class="locked">
+        <p>This page is for the studio's admin. Sign in once with the admin Google account and this browser will remember you: the Admin button will then show at the top of every page.</p>
+        <button class="btn" id="admin-signin" type="button">Sign in with Google</button>
+        <p id="admin-status" role="status"></p>
+      </div>
       <!-- Shown only when the admin is signed in. Anyone can still read this code, so keep private data off it. -->
       <div class="admin-only">
         <p id="admin-who"></p>
@@ -58,6 +61,7 @@
           <a class="tool" href="https://github.com/Powe4FULE/citrusgames.github.io"><strong>Website code</strong><span>The site's files on GitHub</span></a>
           <a class="tool" href="https://console.firebase.google.com/"><strong>Firebase</strong><span>Sign-in settings and signed-up users</span></a>
         </div>
+        <div class="btns"><button class="btn ghost" id="admin-signout" type="button">Sign out</button></div>
       </div>
     </div>
   </section>
